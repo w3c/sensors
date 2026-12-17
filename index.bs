@@ -1025,7 +1025,7 @@ confused with the possible states of the underlying [=platform sensor=] or [=dev
 ### Sensor garbage collection ### {#sensor-garbage-collection}
 
 A {{Sensor}} object whose {{[[state]]}} is "activating" must not be garbage collected
-if there are any event listeners registered for "activated" events, "reading" events,
+if there are any event listeners registered for "activate" events, "reading" events,
 or "error" events.
 
 A {{Sensor}} object whose {{[[state]]}} is "activated" must not be garbage collected
