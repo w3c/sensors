@@ -1456,7 +1456,7 @@ to {{SensorErrorEventInit}}.
         1.  Return.
     1.  [=Assert=]: |sensor_instance|.{{Sensor/[[frequency]]}} is not null.
     1.  [=Assert=]: |sensor_instance|.{{Sensor/[[frequency]]}} is greater than 0.
-    1.  Let |reportingInterval| be the result of 1 / |sensor_instance|.{{Sensor/[[frequency]]}}.
+    1.  Let |reportingInterval| be the result, in milliseconds, of 1000 / |sensor_instance|.{{Sensor/[[frequency]]}}.
     1.  Let |timestampDelta| be the result of [=latest reading=]["timestamp"] - |lastReportedTimestamp|.
     1.  If  |timestampDelta| is greater than or equal to |reportingInterval|
         1.  Queue a task to run [=notify new reading=] with |sensor_instance| as an argument.
