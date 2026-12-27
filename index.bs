@@ -2179,7 +2179,7 @@ otherwise, the [=sensor feature names=] matches the same [=sensor type|type=]-as
 The accelerometer feature is selectively enabled for third-party origin by adding an
 <{iframe/allow}> attribute to the frame container element:
 <pre highlight="html">
-  &lt;iframe src="https://third-party.com" allow="accelerometer"/&gt;&lt;/iframe&gt;
+  &lt;iframe src="https://third-party.com" allow="accelerometer"&gt;&lt;/iframe&gt;
 </pre>
 </div>
 
@@ -2198,7 +2198,7 @@ that are used as a source of fusion.
 Allow third-party origin to use accelerometer, magnetometer and gyroscope features
 that are required by the absolute orientation sensor.
 <pre highlight="html">
-  &lt;iframe src="https://third-party.com" allow="accelerometer; magnetometer; gyroscope"/&gt;
+  &lt;iframe src="https://third-party.com" allow="accelerometer; magnetometer; gyroscope"&gt;&lt;/iframe&gt;
 </pre>
 </div>
 
