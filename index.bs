@@ -523,7 +523,7 @@ which would have issues of its own.
 The term <dfn id="concept-device-sensor">device sensor</dfn> refers to a device's underlying
 physical sensor instance.
 
-A [=device sensor=] measures a physical quantities
+A [=device sensor=] measures physical quantities
 and provides a corresponding <dfn export>sensor reading</dfn>
 which is a source of information about the environment.
 
