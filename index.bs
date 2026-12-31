@@ -2172,7 +2172,7 @@ tokens of every associated [=policy-controlled feature|feature=].
 
 A [=low-level=] {{Sensor|sensor}} may use its interface name as a [=policy-controlled feature=] token,
 for instance, "gyroscope" or "accelerometer". Unless the [=extension specification=] defines
-otherwise, the [=sensor feature names=] matches the same [=sensor type|type=]-associated
+otherwise, the [=sensor feature names=] match the same [=sensor type|type=]-associated
 [=sensor permission names=].
 
 <div class="example html">
