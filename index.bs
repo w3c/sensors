@@ -1994,7 +1994,7 @@ should be named after the full name of these values.
 For example, the `Thermometer` interface should hold
 the [=sensor reading=]'s value in
 a `temperature` attribute (and not a `value` or `temp` attribute).
-A good starting point for naming are the
+A good starting point for naming is the
 Quantities, Units, Dimensions and Data Types Ontologies [[QUDT]].
 
 
